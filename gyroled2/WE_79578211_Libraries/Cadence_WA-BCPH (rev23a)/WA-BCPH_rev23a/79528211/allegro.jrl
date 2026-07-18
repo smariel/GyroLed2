@@ -1,0 +1,69 @@
+\t (00:00:47) allegro 17.2 P028 Windows SPB 64-bit Edition
+\t (00:00:47)     Journal start - Fri May 05 15:05:20 2023
+\t (00:00:47)         Host=W-E-01301 User=yingchun.shan Pid=14180 CPUs=8
+\t (00:00:47) CmdLine= C:\Cadence\SPB_17.2\tools\bin\allegro.exe
+\t (00:00:47) 
+\d (00:00:47) Design opened: C:/Syc/OrCAD/Library/eiCan/Assembly/WA-BCPH/WA-BCPH_rev23a/79528211/WA-BCPH_79528211.dra
+\t (00:00:48) Grids are drawn 5.1200, 5.1200 apart for enhanced viewability.
+\i (00:00:48) trapsize 44444
+\i (00:00:48) generaledit 
+\i (00:00:49) pick grid 20.6622 -3.2432
+\t (00:00:49) last pick:  20.6600 -3.2400
+\i (00:00:50) replay AddStepFile.scr 
+\i (00:00:50) version 17.2 
+\t (00:00:50) Script version: 17.2
+\i (00:00:50) setwindow pcb 
+\i (00:00:50) trapsize 414 
+\i (00:00:50) generaledit 
+\i (00:00:50) step pkg map 
+\i (00:00:51) trapsize 2649
+\i (00:12:36) setwindow form.pkgmap3d
+\i (00:12:36) FORM pkgmap3d done  
+\i (00:12:36) setwindow pcb
+\i (00:12:36) generaledit 
+\i (00:12:37) pick grid 19.6556 1.3660
+\t (00:12:37) last pick:  19.6600 1.3700
+\i (00:12:38) replay AddStepFile.scr 
+\i (00:12:38) version 17.2 
+\t (00:12:38) Script version: 17.2
+\i (00:12:38) setwindow pcb 
+\i (00:12:38) trapsize 414 
+\i (00:12:38) generaledit 
+\i (00:12:38) step pkg map 
+\i (00:12:39) trapsize 2649
+\i (00:12:42) setwindow form.pkgmap3d
+\i (00:12:42) FORM pkgmap3d rotation_x 0 
+\i (00:12:46) FORM pkgmap3d rotation_x -90 
+\i (00:12:49) FORM pkgmap3d rotation_z 0 
+\i (00:12:55) FORM pkgmap3d rotation_z 180 
+\i (00:13:01) FORM pkgmap3d view_orientation Front 
+\i (00:13:06) FORM pkgmap3d rotation_x 0 
+\i (00:13:09) FORM pkgmap3d rotation_x 90 
+\i (00:13:14) FORM pkgmap3d view_orientation Bottom 
+\i (00:13:19) FORM pkgmap3d view_orientation Front 
+\i (00:13:22) FORM pkgmap3d view_orientation Top 
+\i (00:13:27) FORM pkgmap3d save_current  
+\i (00:13:29) FORM pkgmap3d view_orientation Front 
+\i (00:13:40) FORM pkgmap3d view_orientation Top 
+\i (00:13:49) FORM pkgmap3d done  
+\i (00:13:49) setwindow pcb
+\i (00:13:49) generaledit 
+\i (00:13:50) 3d_viewer 
+\i (00:13:51) setwindow pcb3D
+\i (00:13:51) trapsize 2649
+\i (00:13:51) setwindow pcb
+\i (00:13:51) generaledit 
+\i (00:13:53) save 
+\i (00:13:54) fillin yes 
+\t (00:13:54) Symbol 'wa-bcph_79528211.psm' created.
+\i (00:13:54) generaledit 
+\i (00:13:55) 3d_viewer 
+\i (00:13:55) setwindow pcb3D
+\i (00:13:55) trapsize 2649
+\i (00:13:55) setwindow pcb
+\i (00:13:55) generaledit 
+\i (00:13:56) setwindow pcb3D
+\i (00:13:56) trapsize 2649
+\i (00:14:02) setwindow pcb
+\i (00:14:02) exit 
+\t (00:14:03)     Journal end - Fri May 05 15:18:36 2023
